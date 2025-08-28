@@ -1,0 +1,13 @@
+[26-Oct-2020 13:00:10 Etc/GMT] PHP Fatal error:  Call to a member function real_escape_string() on boolean in /home/anythpcp/public_html/Gouravdata/Matrimonial/system/database/drivers/mysqli/mysqli_driver.php on line 393
+[26-Oct-2020 13:00:47 Etc/GMT] PHP Fatal error:  Call to a member function real_escape_string() on boolean in /home/anythpcp/public_html/Gouravdata/Matrimonial/system/database/drivers/mysqli/mysqli_driver.php on line 393
+[26-Oct-2020 13:02:39 Etc/GMT] PHP Fatal error:  Call to a member function row() on boolean in /home/anythpcp/public_html/Gouravdata/Matrimonial/application/libraries/Paypal.php on line 111
+[26-Oct-2020 13:02:42 Etc/GMT] PHP Fatal error:  Call to a member function row() on boolean in /home/anythpcp/public_html/Gouravdata/Matrimonial/application/libraries/Paypal.php on line 111
+[30-Oct-2020 12:07:56 Etc/GMT] PHP Parse error:  syntax error, unexpected ';' in /home/anythpcp/public_html/Gouravdata/Matrimonial/application/controllers/Home.php on line 1495
+[30-Oct-2020 12:07:59 Etc/GMT] PHP Parse error:  syntax error, unexpected ';' in /home/anythpcp/public_html/Gouravdata/Matrimonial/application/controllers/Home.php on line 1495
+[30-Oct-2020 12:08:07 Etc/GMT] PHP Parse error:  syntax error, unexpected ';' in /home/anythpcp/public_html/Gouravdata/Matrimonial/application/controllers/Home.php on line 1495
+[31-Oct-2020 11:59:50 Asia/Kolkata] PHP Parse error:  syntax error, unexpected '}' in /home/anythpcp/public_html/Gouravdata/Matrimonial/application/views/front/profile/dashboard/attach_document.php on line 12
+[31-Oct-2020 11:59:55 Asia/Kolkata] PHP Parse error:  syntax error, unexpected '}' in /home/anythpcp/public_html/Gouravdata/Matrimonial/application/views/front/profile/dashboard/attach_document.php on line 12
+[31-Oct-2020 08:33:23 Etc/GMT] PHP Parse error:  syntax error, unexpected '$path' (T_VARIABLE) in /home/anythpcp/public_html/Gouravdata/Matrimonial/application/controllers/Home.php on line 1948
+[31-Oct-2020 08:33:32 Etc/GMT] PHP Parse error:  syntax error, unexpected '$path' (T_VARIABLE) in /home/anythpcp/public_html/Gouravdata/Matrimonial/application/controllers/Home.php on line 1948
+[31-Oct-2020 08:33:37 Etc/GMT] PHP Parse error:  syntax error, unexpected '$path' (T_VARIABLE) in /home/anythpcp/public_html/Gouravdata/Matrimonial/application/controllers/Home.php on line 1948
+[31-Oct-2020 15:46:23 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/anythpcp/public_html/Gouravdata/Matrimonial/application/views/front/profile/dashboard/attach_document.php on line 34
